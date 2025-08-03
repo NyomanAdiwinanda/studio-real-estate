@@ -1,9 +1,26 @@
-# Sanity Clean Content Studio
+# Studio Real Estate
 
-Congratulations, you have now installed the Sanity Content Studio, an open-source real-time content editing environment connected to the Sanity backend.
+This repository contains a Sanity Studio project for managing real estate property listings. It provides a content management interface for creating, editing, and publishing property data, including images, pricing, location, and descriptions.
 
-Now you can do the following things:
+## Features
 
-- [Read “getting started” in the docs](https://www.sanity.io/docs/introduction/getting-started?utm_source=readme)
-- [Join the Sanity community](https://www.sanity.io/community/join?utm_source=readme)
-- [Extend and build plugins](https://www.sanity.io/docs/content-studio/extending?utm_source=readme)
+- **Property schema** for real estate listings, with the following fields:
+  - `title` (string): The name of the property. Must be unique.
+  - `slug` (auto-generated): URL-friendly identifier, automatically generated from the title and validated for uniqueness.
+  - `location` (string): The property's location.
+  - `price` (number): The price of the property.
+  - `image` (file upload): Upload images of the property, with hotspot support.
+  - `description` (rich text): Detailed property description using a rich text editor.
+  - `isPublished` (boolean): Controls whether the property is published or not.
+
+## Run The Studio Locally
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the Sanity Studio:
+   ```bash
+   npm run dev
+   ```
+3. Access the studio at `http://localhost:3333` (default)
